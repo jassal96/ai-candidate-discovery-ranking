@@ -1,0 +1,56 @@
+[
+  {
+    "candidate_id": "sample-a",
+    "semantic_score": 0.72,
+    "skills": [
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Embeddings"
+      }
+    ],
+    "profile": {
+      "years_of_experience": 5,
+      "headline": "Synthetic profile",
+      "current_title": "Engineer"
+    },
+    "redrob_signals": {},
+    "career_history": []
+  },
+  {
+    "candidate_id": "sample-b",
+    "semantic_score": 0.68,
+    "skills": [
+      {
+        "name": "Python"
+      }
+    ],
+    "profile": {
+      "years_of_experience": 4,
+      "headline": "Synthetic profile",
+      "current_title": "Engineer"
+    },
+    "redrob_signals": {},
+    "career_history": []
+  },
+  {
+    "candidate_id": "sample-c",
+    "semantic_score": 0.76,
+    "skills": [
+      {
+        "name": "Ranking"
+      },
+      {
+        "name": "Retrieval"
+      }
+    ],
+    "profile": {
+      "years_of_experience": 6,
+      "headline": "Synthetic profile",
+      "current_title": "Engineer"
+    },
+    "redrob_signals": {},
+    "career_history": []
+  }
+]

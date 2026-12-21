@@ -1,0 +1,44 @@
+name: Candidate discovery checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pip check
+      - run: ruff check . && ruff format --check .
+      - run: python -m pytest -q
+      - run: python -m checks.evaluate
+      - run: python main.py --limit 3 --output artifacts/demo.csv
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: docker build -t candidate-review .
+      - run: docker run --rm candidate-review python main.py --limit 3
+      - run: python -m pip install playwright && python -m playwright install --with-deps chromium
+      - name: Exercise the demo in Chromium
+        run: |
+          docker run --detach --name app -p 127.0.0.1:8501:8501 candidate-review
+          curl -fsS --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:8501/_stcore/health
+          python -m checks.browser
+      - if: failure()
+        run: docker logs app || true

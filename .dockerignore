@@ -1,0 +1,13 @@
+**
+!app.py
+!dashboard_data.py
+!style.css
+!main.py
+!requirements-demo.txt
+!src/
+!src/**/*.py
+!src/*.py
+!examples/
+!examples/*.json
+!.streamlit/
+!.streamlit/config.toml

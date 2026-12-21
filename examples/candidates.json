@@ -1,0 +1,296 @@
+[
+  {
+    "candidate_id": "P-001",
+    "profile": {
+      "current_title": "Search relevance engineer",
+      "summary": "Deployed hybrid retrieval for a product catalog. Tuned ranking with query judgments and measured NDCG for rare queries.",
+      "years_of_experience": 5
+    },
+    "skills": [
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Ranking"
+      },
+      {
+        "name": "Embeddings"
+      },
+      {
+        "name": "Retrieval"
+      },
+      {
+        "name": "NDCG"
+      },
+      {
+        "name": "SQL"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-002",
+    "profile": {
+      "current_title": "Analytics engineer",
+      "summary": "Modeled warehouse data with SQL and dbt. Added schema checks and scheduled analytics pipelines in Airflow.",
+      "years_of_experience": 4
+    },
+    "skills": [
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "dbt"
+      },
+      {
+        "name": "Airflow"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "BigQuery"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-003",
+    "profile": {
+      "current_title": "UI engineer",
+      "summary": "Created accessible React components and a design system with keyboard navigation. Added browser tests in Playwright.",
+      "years_of_experience": 3
+    },
+    "skills": [
+      {
+        "name": "React"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "CSS"
+      },
+      {
+        "name": "Accessibility"
+      },
+      {
+        "name": "Playwright"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-004",
+    "profile": {
+      "current_title": "Site reliability engineer",
+      "summary": "Operated Kubernetes clusters on AWS. Managed infrastructure with Terraform and wrote Prometheus alerts for incident response.",
+      "years_of_experience": 6
+    },
+    "skills": [
+      {
+        "name": "Kubernetes"
+      },
+      {
+        "name": "Terraform"
+      },
+      {
+        "name": "AWS"
+      },
+      {
+        "name": "Prometheus"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "Go"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-005",
+    "profile": {
+      "current_title": "Applied ML engineer",
+      "summary": "Built embeddings for semantic search. Served vector retrieval in Python and evaluated recall on multilingual queries.",
+      "years_of_experience": 4
+    },
+    "skills": [
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Embeddings"
+      },
+      {
+        "name": "Retrieval"
+      },
+      {
+        "name": "PyTorch"
+      },
+      {
+        "name": "FastAPI"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-006",
+    "profile": {
+      "current_title": "Data pipeline engineer",
+      "summary": "Orchestrated Spark batch jobs in Airflow. Tested transformations in dbt and built SQL data quality checks.",
+      "years_of_experience": 5
+    },
+    "skills": [
+      {
+        "name": "Spark"
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Airflow"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "dbt"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-007",
+    "profile": {
+      "current_title": "Full stack developer",
+      "summary": "Built reusable TypeScript components in React and transactional APIs. Maintained web analytics and release tooling.",
+      "years_of_experience": 4
+    },
+    "skills": [
+      {
+        "name": "React"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "CSS"
+      },
+      {
+        "name": "SQL"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-008",
+    "profile": {
+      "current_title": "Cloud developer",
+      "summary": "Automated infrastructure releases to AWS with Terraform. Containerized Python services with Docker.",
+      "years_of_experience": 3
+    },
+    "skills": [
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Terraform"
+      },
+      {
+        "name": "Docker"
+      },
+      {
+        "name": "AWS"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-009",
+    "profile": {
+      "current_title": "Information retrieval researcher",
+      "summary": "Compared ranking losses and BM25 for document search. Measured NDCG on relevance judgments for a multilingual product catalog.",
+      "years_of_experience": 6
+    },
+    "skills": [
+      {
+        "name": "Retrieval"
+      },
+      {
+        "name": "Ranking"
+      },
+      {
+        "name": "NDCG"
+      },
+      {
+        "name": "Java"
+      },
+      {
+        "name": "Python"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-010",
+    "profile": {
+      "current_title": "Backend engineer",
+      "summary": "Built Python APIs to serve a product catalog. Added SQL migrations and query performance monitoring.",
+      "years_of_experience": 2
+    },
+    "skills": [
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "FastAPI"
+      },
+      {
+        "name": "Docker"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-011",
+    "profile": {
+      "current_title": "Quality engineer",
+      "summary": "Automated web regression tests with Playwright and TypeScript. Audited keyboard accessibility and browser compatibility.",
+      "years_of_experience": 5
+    },
+    "skills": [
+      {
+        "name": "Playwright"
+      },
+      {
+        "name": "TypeScript"
+      },
+      {
+        "name": "Accessibility"
+      },
+      {
+        "name": "CSS"
+      }
+    ]
+  },
+  {
+    "candidate_id": "P-012",
+    "profile": {
+      "current_title": "Observability engineer",
+      "summary": "Instrumented production services with distributed tracing. Set reliability targets for Kubernetes workloads and monitored releases.",
+      "years_of_experience": 4
+    },
+    "skills": [
+      {
+        "name": "Prometheus"
+      },
+      {
+        "name": "Kubernetes"
+      },
+      {
+        "name": "Go"
+      },
+      {
+        "name": "Docker"
+      }
+    ]
+  }
+]

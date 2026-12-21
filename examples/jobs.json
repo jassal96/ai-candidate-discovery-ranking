@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Search engineer",
+    "job_text": "Build ranking and retrieval services in Python. Tune hybrid search, evaluate relevance with NDCG and deploy vector search for product catalogs.",
+    "required_skills": [
+      "Python",
+      "Retrieval",
+      "Ranking",
+      "NDCG",
+      "Embeddings"
+    ]
+  },
+  {
+    "title": "Data engineer",
+    "job_text": "Develop SQL data pipelines for warehouse analytics. Orchestrate daily batch jobs with Airflow, test transformations in dbt, and monitor data quality.",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Airflow",
+      "dbt",
+      "Spark"
+    ]
+  },
+  {
+    "title": "Frontend engineer",
+    "job_text": "Build accessible web interfaces in React and TypeScript. Create reusable components, test keyboard navigation and automate browser tests with Playwright.",
+    "required_skills": [
+      "React",
+      "TypeScript",
+      "Accessibility",
+      "Playwright",
+      "CSS"
+    ]
+  },
+  {
+    "title": "Platform engineer",
+    "job_text": "Operate Kubernetes clusters on AWS with Terraform. Automate infrastructure releases, observability and incident response for production services.",
+    "required_skills": [
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "Prometheus",
+      "Docker"
+    ]
+  }
+]

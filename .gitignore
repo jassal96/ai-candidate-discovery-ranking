@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build
+build/
+dist/
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# HuggingFace cache
+.cache/
+
+# ===========================
+# DATASETS
+# ===========================
+data/India_runs_data_and_ai_challenge/candidates.jsonl
+
+# ===========================
+# GENERATED ARTIFACTS
+# ===========================
+artifacts/chroma_db/
+artifacts/*.json
+artifacts/processed/
+
+submission.csv
+.env.*
+!.env.example
+*.pyc
+*.pkl
+*.joblib
+*.npz
+*.npy
+*.db
+/data/
+/output/
+/processed/
+/embeddings/
+/artifacts/
+/experiments/
+/runs/
+/model.txt
+.streamlit/secrets.toml
+.ruff_cache/
+.coverage
+*.jsonl
+*.docx
+*.pdf
+*.zip
+uploads/
+!examples/*.jsonl

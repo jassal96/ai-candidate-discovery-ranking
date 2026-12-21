@@ -1,0 +1,6 @@
+-r requirements-demo.txt
+# Optional integrations for local embeddings and provider review.
+chromadb==1.5.9
+sentence-transformers==5.6.0
+groq==0.37.1
+python-docx==1.2.0
